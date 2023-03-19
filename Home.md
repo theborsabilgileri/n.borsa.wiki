@@ -1,1 +1,1 @@
-[Hisse senedi analizi nasıl yapılır?](Hisse senedi analizi nasıl yapılır?.md)
+[Hisse senedi analizi nasıl yapılır?](./Hisse senedi analizi nasıl yapılır?.md)
