@@ -1,1 +1,1 @@
-Welcome to the n.borsa wiki!
+[Hisse senedi analizi nasıl yapılır?](Hisse senedi analizi nasıl yapılır?.md)
