@@ -1,1 +1,3 @@
-[Hisse senedi analizi nasıl yapılır?](https://github.com/theborsabilgileri/n.borsa.wiki.git)
+[Hisse senedi analizi nasıl yapılır?](Hisse-senedi-analizi-nasıl-yapılır?.md)
+
+[Notlar](Notlar.md)
